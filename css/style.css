@@ -1,0 +1,111 @@
+html, body {
+    margin: 0;
+    min-height: 100%;
+}
+
+body {
+    font-family: 'Cormorant Garamond', serif;
+    min-height: 100vh;
+    color: #694F3B;
+    background-image: url("../images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+.navi {
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+    margin-top: 50px;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 50px;
+    text-align: center;
+}
+
+.line {
+    width: 500px;
+    height: 2px;
+    background-color: #73583F;
+    margin: 20px auto;
+}
+
+.age {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.number {
+    font-size: 65px;
+    font-weight: bold;
+}
+
+.years {
+    font-size: 35px;
+}
+
+.abc {
+    display: flex;
+    justify-content: center;
+    font-family: 'Lora', serif;
+    text-align: center;
+    font-size: 25px;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: transform 0.5s ease;
+
+    width: 250px;
+    height: 40px;
+
+    background-color: #73583F;
+    color: #F3E8DC;
+
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+.btn:active {
+    transform: scale(1.13);
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 5px 15px;
+    cursor: pointer;
+}
+
+.bottom-text {
+    display: flex;
+    justify-content: center;
+    
+    font-size: 29px;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    margin: 0;
+}
+
